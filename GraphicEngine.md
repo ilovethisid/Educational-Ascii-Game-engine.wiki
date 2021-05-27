@@ -1,6 +1,6 @@
-### Documentation for GraphicEngine 
+# GraphicEngine 
 
-** GraphicEngine contains fuctions to help Console display and making image Matrix for Object.**
+**GraphicEngine contains fuctions to help Console display and making image Matrix for Object.**
 
 Operation 
 It use tmp_screen_buffer to save screen’s temporary image like moving balls.
