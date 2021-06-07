@@ -151,9 +151,9 @@ getEnginePath ( )
 ```
 
 ### Returns
-| Value | Description                                            |
-|-------|--------------------------------------------------------|
-| char* | 반환 받은 KeyListener 내부의 method에 접근할 수 있습니다. |
+| Value | Description                  |
+|-------|------------------------------|
+| char* | 경로명 문자열의 시작주소입니다. |
 
 ## Example
 ```cpp
