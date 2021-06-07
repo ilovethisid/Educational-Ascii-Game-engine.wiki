@@ -86,7 +86,7 @@ start ( )
 ```cpp
     TestGame* test_game = new TestGame();
     test_game->setFPS(12);
-    test_game->buildScreen(SCREEN_WIDTH, SCREEN_HEIGHT, 11, 11);
+    test_game->buildScreen(120, 70, 11, 11);
     // set pause and resume key to RETURN key
     test_game->setPauseKey(EAG_VKEY_RETURN);
     test_game->setResumeKey(EAG_VKEY_RETURN);
