@@ -71,21 +71,31 @@ setResumeKey ( key )
 |------|-------|---------------------------------------------------------------|
 | key  | int   | 입력키를 지정합니다. 가능한 입력키의 목록은 KeyMacro를 참고하세요. |
 
+## start
+
+앞서 설정한 옵션값들을 기준으로 Game loop를 시작하여 생성한 console창에 update를 시작합니다.
+
+### Usage
+
+```c
+start ( )
+```
+
 ## Example
 
 ```cpp
     TestGame* test_game = new TestGame();
     test_game->setFPS(12);
     test_game->buildScreen(SCREEN_WIDTH, SCREEN_HEIGHT, 11, 11);
+    // set pause and resume key to RETURN key
     test_game->setPauseKey(EAG_VKEY_RETURN);
     test_game->setResumeKey(EAG_VKEY_RETURN);
-
+    test_game->start();
 ```
 
     KeyListener& getKeyListener();
     char* getEnginePath();
 
-    void start();
     void virtual updateLoop();
     void virtual checkKey();
     void exit();`
