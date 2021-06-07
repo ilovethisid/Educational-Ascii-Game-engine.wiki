@@ -20,7 +20,7 @@ buildScreen ( width, height, fontw, fonth )
 | fonth  | int   | Console창에 출력되는 문자 한 칸의 세로길이를 지정합니다. |
 
 ## setFPS
-**(Optional)** Console의 초당 Frame update 횟수를 지정합니다. 설정하지 않을 경우의 기본값은 30 FPS 입니다.
+**(Optional)** Console의 초당 frame update 횟수를 지정합니다. 설정하지 않을 경우의 기본값은 30 FPS 입니다.
 
 ### Usage
 ```c
@@ -130,7 +130,7 @@ void TestGame::checkKey() { ... }
 기타 유용한 기능들입니다.
 
 ## getKeyListener
-KeyListener class에서 지원하는 모든 기능을 사용하기 위해 호출합니다.
+`KeyListener` class에서 지원하는 모든 기능을 사용하기 위해 호출합니다.
 
 ### Usage
 ```cpp
