@@ -84,6 +84,7 @@ test_game->buildScreen(120, 70, 11, 11);
 test_game->setPauseKey(EAG_VKEY_RETURN);
 test_game->setResumeKey(EAG_VKEY_RETURN);
 test_game->start();
+test_game->exit();
 ```
 
 
