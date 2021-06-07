@@ -1,4 +1,4 @@
-**Game Loop는 매 Frame별로 실행할 명령을 결정하고 EAG engine의 모든 component들을 연결시켜 주는 역할을 합니다**
+**Game Loop는 매 Frame별로 실행할 명령을 결정하고 EAG engine의 모든 component들을 연결시켜 주는 역할을 합니다**  
 
 # Console builder functions
 최초 1회만 실행되며, 게임을 실행하는 console창을 만들기 위해서 여러가지 옵션을 설정하는 단계입니다.
@@ -84,7 +84,7 @@ test_game->setPauseKey(EAG_VKEY_RETURN);
 test_game->setResumeKey(EAG_VKEY_RETURN);
 test_game->start();
 ```
-
+  
 # Inner loop functions
 Game Loop가 실행되고 나서 호출되는 method들 입니다.
 
