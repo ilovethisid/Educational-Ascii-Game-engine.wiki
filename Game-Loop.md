@@ -1,6 +1,6 @@
 **Game Loop는 매 Frame별로 실행할 명령을 결정하고 EAG engine의 모든 component들을 연결시켜 주는 역할을 합니다**
 
-# Console Builder functions
+# Console builder functions
 
 최초 1회만 실행되며, 게임을 실행하는 console창을 만들기 위해서 여러가지 옵션을 설정하는 단계입니다.
 
@@ -81,6 +81,16 @@ setResumeKey ( key )
 start ( )
 ```
 
+## exit
+
+Game loop를 종료합니다.
+
+### Usage
+
+```c
+exit ( )
+```
+
 ## Example
 
 ```cpp
@@ -93,9 +103,38 @@ start ( )
     test_game->start();
 ```
 
+# Inner loop functions
+
+Game Loop가 실행되고 나서 호출되는 method들 입니다.
+
+## initialize
+
+`start()`가 호출되면 최초로 1회 실행되는 method입니다.
+
+### Usage
+
+```c
+initialize ( )
+```
+## updateLoop
+
+Game Loop 내에서 반복적으로 호출되며, 이 method 내부에 구현함으로써 게임의 흐름을 진행시킬 수 있습니다.
+
+### Usage
+
+```c
+updateLoop ( )
+```
+
+## checkKey
+
+`updateLoop()`가 호출되기 직전에 실행되며, KeyListener를 구현하는 부분입니다.
+
+### Usage
+
+```c
+checkKey ( )
+```
+
     KeyListener& getKeyListener();
     char* getEnginePath();
-
-    void virtual updateLoop();
-    void virtual checkKey();
-    void exit();`
