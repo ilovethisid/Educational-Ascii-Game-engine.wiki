@@ -76,13 +76,13 @@ exit ( )
 
 ## Example
 ```cpp
-    TestGame* test_game = new TestGame();
-    test_game->setFPS(12);
-    test_game->buildScreen(120, 70, 11, 11);
-    // set pause and resume key to RETURN key
-    test_game->setPauseKey(EAG_VKEY_RETURN);
-    test_game->setResumeKey(EAG_VKEY_RETURN);
-    test_game->start();
+TestGame* test_game = new TestGame();
+test_game->setFPS(12);
+test_game->buildScreen(120, 70, 11, 11);
+// set pause and resume key to RETURN key
+test_game->setPauseKey(EAG_VKEY_RETURN);
+test_game->setResumeKey(EAG_VKEY_RETURN);
+test_game->start();
 ```
 
 # Inner loop functions
@@ -100,7 +100,7 @@ Game Loop 내에서 반복적으로 호출되며, 이 method 내부에 구현함
 
 ### Usage
 ```cpp
-void updateLoop () override { ... }
+void updateLoop() override { ... }
 ```
 
 ## checkKey
@@ -108,7 +108,7 @@ void updateLoop () override { ... }
 
 ### Usage
 ```cpp
-void checkKey () override { ... }
+void checkKey() override { ... }
 ```
 
 ## Example
@@ -126,5 +126,42 @@ void TestGame::updateLoop() { ... }
 void TestGame::checkKey() { ... }
 ```
 
-    KeyListener& getKeyListener();
-    char* getEnginePath();
+# Extras
+기타 유용한 기능들입니다.
+
+## getKeyListener
+KeyListener class에서 지원하는 모든 기능을 사용하기 위해 호출합니다.
+
+### Usage
+```cpp
+getKeyListener ( )
+```
+
+### Returns
+| Value       | Description                                            |
+|-------------|--------------------------------------------------------|
+| KeyListener | 반환 받은 KeyListener 내부의 method에 접근할 수 있습니다. |
+
+## getEnginePath
+EAG engine이 포함된 경로명을 반환합니다. 
+
+### Usage
+```cpp
+getEnginePath ( )
+```
+
+### Returns
+| Value | Description                                            |
+|-------|--------------------------------------------------------|
+| char* | 반환 받은 KeyListener 내부의 method에 접근할 수 있습니다. |
+
+## Example
+```cpp
+void TestGame::checkKey()
+{
+    if (getKeyListener().keycheck(EAG_VKEY_UP))
+        obj.rigidbody.setVelocity(0, -2);
+}
+std::cout << test_game->getEnginePath() << std::endl;
+
+```
