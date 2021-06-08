@@ -4,8 +4,8 @@
 
 * [initialize](#initialize)
   * [Object](#object)
-  * [Matrix](#setfps)
-  * [Rigidbody](#setpausekey)
+  * [Matrix](#matrix)
+  * [Rigidbody](#rigidbody)
 
 # initialize
 
