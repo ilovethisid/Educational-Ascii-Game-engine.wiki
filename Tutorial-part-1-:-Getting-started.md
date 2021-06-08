@@ -76,7 +76,6 @@ int main(void) {
 
     game.setFPS(12);
     game.buildScreen(SCREEN_WIDTH, SCREEN_HEIGHT, 11, 11);
-    // set pause and resume key to RETURN key
 
     game.start();
 }
