@@ -10,6 +10,7 @@
 * [[Tutorial part 1 : Getting started]]
   * [[Implemented methods in Tutorial part 1]] 
 * [[Tutorial part 2 : Player movement]]
+  * [[Implemented methods in Tutorial part 2]] 
 * [[Tutorial part 3 : Shoot!]]
 * [[Tutorial part 4 : Enemys]]
 * [[Tutorial part 5 : Bullet and Enemy events]]
