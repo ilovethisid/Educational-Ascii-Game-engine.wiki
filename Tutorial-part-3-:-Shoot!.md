@@ -37,7 +37,7 @@ void Game::initialize()
 }
 ```
 
-Second, we are going to make bullets come out from spaceship. We are going to set Space key to firing bullets.   
+<br>Second, we are going to make bullets come out from spaceship. We are going to set Space key to firing bullets.   
 Add two functions to class Game.
 ```c++
 // Game.cpp
@@ -61,7 +61,7 @@ void Game::makeBullet(int x, int y, int v_x, int v_y, Matrix& image, vector<Obje
 // also to Game.h
 ```
 
-In checkShoot(), we get Space input from KeyListener, and call makeBullet().   
+<br>In checkShoot(), we get Space input from KeyListener, and call makeBullet().   
 In makeBullet(), we create Object bullet and make rigidbody, and set Velocity to move bullet forward. 
 
 checkShoot needs two paramaters, vector of bullets and player. So, we need to create vector of bullets. In Game.h, create vector of bullets.   
@@ -85,7 +85,7 @@ void Game::checkKey()
 }
 ```
 
-We implemented to this so far, but if you run, bullet won't come out. Why? Because we didn't draw bullets(we didn't render the bullets).   
+<br>We implemented to this so far, but if you run, bullet won't come out. Why? Because we didn't draw bullets(we didn't render the bullets).   
 So in updateLoop(), add drawing bullets. 
 ```c++
 void Game::updateLoop()
@@ -99,7 +99,7 @@ void Game::updateLoop()
 }
 ```
 
-If you run, bullet will come out. But it doesn't move!!! That's because we didn't make bullet to move in updateLoop() function.   
+<br>If you run, bullet will come out. But it doesn't move!!! That's because we didn't make bullet to move in updateLoop() function.   
 But, as we talked about it last time, Object::move() needs vector of objects to detect collision. What's the object that bullet collides into?   
 Right. Enemys. Next time, we will make enemys.
 
