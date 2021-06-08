@@ -59,6 +59,7 @@ void Game::makeBullet(int x, int y, int v_x, int v_y, Matrix& image, vector<Obje
 }
 
 // also to Game.h
+// (makeBullet is static function)
 ```
 
 <br>In checkShoot(), we get Space input from KeyListener, and call makeBullet().   
