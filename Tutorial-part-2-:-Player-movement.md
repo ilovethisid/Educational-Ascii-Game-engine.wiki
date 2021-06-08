@@ -51,8 +51,10 @@ Hence, we will make vector of objects that participate in a game.
 
 <br>In class game_loop, vector of Object* is already declared. So, we will use that to store player and boundary.   
 Add following sentences to Game::initialize() :   
-```c++ objects.push_back(boundary);
-objects.push_back(player);```
+```c++
+objects.push_back(boundary);
+objects.push_back(player);
+```
 
 Now, add player movement before drawing the objects.
 
