@@ -1,7 +1,7 @@
-### Game Engine Components
+## Game Engine Components
 [[Game Loop]]   
 [[GraphicEngine]]   
 [[Key Listener]]   
 [[Physics Engine]]
-### Tutorial - spaceship game
+## Tutorial - spaceship game
 [[Tutorial part 0 : Introduction]]
