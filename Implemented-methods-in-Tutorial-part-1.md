@@ -8,7 +8,7 @@
   * [Rigidbody](#rigidbody)
 
 # initialize
-
+`start()`가 호출되면 최초로 1회 실행되는 method입니다.
 ## Object
 Object class에서는 console에서 움직이면서 간단한 물리법칙을 적용할 수 있는 object들을 생성할 수 있습니다.
 
@@ -89,6 +89,9 @@ Matrix를 넘겨주면 모양을 따라 rigid body를 생성합니다.
 | Name   | Value  | Description                   |
 |--------|--------|-------------------------------|
 | matrix | Matrix | rigidbody를 생성할 재료 Matrix |
+
+# updateLoop
+Game Loop 내에서 반복적으로 호출되며, 이 method 내부에 구현함으로써 게임의 흐름을 진행시킬 수 있습니다.
 
 ## Console
 console 창 제어를 위한 method가 들어있습니다.
