@@ -43,8 +43,28 @@ void Game::checkMove(Object& obj)
 }
 ```
 
-If you set velocity for object, the object will move by its velocity. But, Object.move needs paramater of other objects to detect collision before moving. 
+If you set velocity for object, the object will move by its velocity. But, if you compile and run, player won't move. It's because you didn't call function Object::move(). But, Object.move needs paramater of other objects to detect collision before moving. 
 
-Object.move(vector<Object*> objects)
+  Object.move(vector<Object*> objects)
 
 Hence, we will make vector of objects that participate in a game. 
+
+<br>In class game_loop, vector of Object* is already declared. So, we will use that to store player and boundary.   
+Add following sentences to Game::initialize() :   
+```c++ objects.push_back(boundary);
+objects.push_back(player);```
+
+Now, add player movement before drawing the objects.
+
+```c++
+void Game::updateLoop()
+{
+    player->move(objects);
+
+    getConsole().drawTmpObject(*player);
+    getConsole().drawTmpObject(*boundary);
+}
+```
+
+Player will move!!   
+Next time, we will implement shooting.
