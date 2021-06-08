@@ -34,6 +34,7 @@ private:
 	public:
 		char life = 1;
 		int fire_interval;
+                int type;
 
 		Enemy(int x, int y, int v_x, int v_y, int type, Matrix& image, Matrix& collider);
 		virtual ~Enemy() {};
