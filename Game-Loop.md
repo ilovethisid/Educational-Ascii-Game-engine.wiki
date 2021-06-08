@@ -2,7 +2,7 @@
 
 #### Table Of Contents
 
-[Console builder functions](#console-builder-functions)
+* [Console builder functions](#console-builder-functions)
   * [buildScreen](#buildscreen)
   * [setFPS](#setfps)
   * [setPauseKey](#setpausekey)
@@ -10,12 +10,12 @@
   * [start](#start)
   * [exit](#exit)
 
-[Inner loop functions](#inner-loop-functions)
+* [Inner loop functions](#inner-loop-functions)
   * [initialize](#initialize)
   * [updateLoop](#updateloop)
   * [checkKey](#checkkey)
 
-[Extras](#extras)
+* [Extras](#extras)
   * [getKeyListener](#getkeylistener)
   * [getEnginePath](#getenginepath)
 
