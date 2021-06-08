@@ -4,7 +4,8 @@ First thing you have to do is to clone our repository and download our source co
 In Main.cpp, create a main function. In here we will create Game object and start the game. But first, we have to make Game class.   
 Make class and name it Game. In Game.cpp, copy the following code.   
 
-`#pragma once
+`
+#pragma once
 
 #include "game_loop.h"
 
@@ -20,10 +21,10 @@ public:
 	void initialize() override;
 	void updateLoop() override;
 };
-
 `
 
-`#include "Game.h"
+`
+#include "Game.h"
 
 Game::Game()
 {
