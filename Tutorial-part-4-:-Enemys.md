@@ -51,6 +51,7 @@ Game::Enemy::Enemy(int x, int y, int v_x, int v_y, int type, Matrix& image, Matr
     rigidbody.makeMatrixCollider(collider);
     rigidbody.setVelocity(v_x, v_y);
     fire_interval = 0;
+    this->type = type;
 }
 
 void Game::Enemy::shoot(Matrix& image, vector<Object*>& enemy_bullets) {
