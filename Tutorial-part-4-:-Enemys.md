@@ -15,6 +15,7 @@ private:
 
 <br>
 Second, we will create Enemy class, using the class Object.   
+
 ```c++
 // Game.h
 
@@ -85,6 +86,7 @@ void Game::makeEnemy()
     Object* enemy = new Enemy(SCREEN_WIDTH / 8 * (rand_num % 5 + 2), 2, rand_num % 4 - 2, type + 1, type, enemy_images[type], enemy_images[type]);
     enemys.push_back(enemy);
 }
+```
 
 We will make enemy continuously having a certain amount of cooldown. Goto updateLoop() and insert following :   
 ```c++
