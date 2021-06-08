@@ -6,6 +6,7 @@
 * [checkMove](#checkmove)
   * [KeyListener](#keylistener)
   * [Rigidbody](#rigidbody)
+  * [Object](#object)
 
 # checkKey
 `updateLoop()`가 호출되기 직전에 실행되며, KeyListener를 구현하는 부분입니다.
@@ -36,3 +37,16 @@ Rigidbody의 속도를 설정합니다. `move()`를 통해 설정된 속도로 R
 |------|-------|---------------------|
 | x    | int   | 설정할 x축 방향 속도 |
 | y    | int   | 설정할 y축 방향 속도 |
+
+
+## Object
+### Used methods
+#### move
+```cpp
+void Object::move(vector<Object*>& objects)
+```
+Rigidbody의 속도를 설정합니다. `move()`를 통해 설정된 속도로 Rigidbody를 움직일 수 있습니다.
+##### Arguments
+| Name    | Value           | Description                |
+|---------|-----------------|----------------------------|
+| objects | vector<Object*> | 처리할 Object가 담긴 vector |
