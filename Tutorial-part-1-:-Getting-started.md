@@ -74,7 +74,7 @@ Now we can just start the game in Main.
 using namespace std;
 
 int main(void) {
-	Game game = Game();
+    Game game = Game();
 
     game.setFPS(12);
     game.buildScreen(SCREEN_WIDTH, SCREEN_HEIGHT, 11, 11);
