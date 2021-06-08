@@ -12,12 +12,18 @@ Rigidbody is a component in object which enables the object to act under the con
 
 ## Rigidbody Members
 Phy_Vector velocity
+
 int x,y
+
 Collider* collider
 
 ## Rigidbody Functions
 void makeBoxCollider(args)
+
 void makeMatrixCollider(args)
+
 void setVelocity(velocity)
+
 void move()
+
 int checkCollision(Object&) - check collision with other object
