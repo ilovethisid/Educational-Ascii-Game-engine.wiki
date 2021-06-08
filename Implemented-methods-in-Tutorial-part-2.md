@@ -4,8 +4,7 @@
 
 * [checkKey](#checkkey)
 * [checkMove](#checkmove)
-  * [Object](#object)
-  * [Matrix](#matrix)
+  * [KeyListener](#keylistener)
   * [Rigidbody](#rigidbody)
 
 # checkKey
