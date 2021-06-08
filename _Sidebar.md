@@ -9,4 +9,4 @@
 * [[Tutorial part 1 : Getting started]]
 * [[Tutorial part 2 : Player movement]]
 * [[Tutorial part 3 : Shoot!]]
-* [[Tutorial part 4 : Enemy]]
+* [[Tutorial part 4 : Enemys]]
