@@ -42,6 +42,7 @@ private:
 	};
 ...
 ```
+
 ```c++
 Game::Enemy::Enemy(int x, int y, int v_x, int v_y, int type, Matrix& image, Matrix& collider) :Object(x, y) {
     makeImage(image);
