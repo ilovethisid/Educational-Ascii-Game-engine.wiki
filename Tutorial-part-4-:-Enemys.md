@@ -77,6 +77,7 @@ Also, push enemy images to enemy_images.
 
 <br>
 Now that we made class Enemy, we can make enemy. We will make enemy.   
+
 ```c++
 // make enemy
 void Game::makeEnemy()
