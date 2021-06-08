@@ -7,6 +7,9 @@ Make class and name it Game. In Game.h and Game.cpp, copy the following code.
 ```c++
 #pragma once
 
+#define SCREEN_WIDTH 120
+#define SCREEN_HEIGHT 70
+
 #include "game_loop.h"
 
 class Game : public GameLoop
@@ -62,8 +65,6 @@ In function initialize(), we initialized player and boundary, and in updateLoop(
 Now we can just start the game in Main. 
 
 ```c++
-#define SCREEN_WIDTH 120
-#define SCREEN_HEIGHT 70
 
 #include <iostream>
 
