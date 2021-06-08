@@ -98,7 +98,7 @@ void Game::updateLoop()
     static int count_frames = 0;
 
     int spawn_interval = (int)fps_;
-    // 3 seconds
+    // 1 second
 
     if (count_frames % spawn_interval == 0) {
         makeEnemy();
