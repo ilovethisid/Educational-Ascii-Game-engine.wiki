@@ -1,0 +1,26 @@
+**Tutorial part 2 : Player movement에서 사용된 EAG engine component들을 소개합니다.**  
+
+#### Table Of Contents
+
+* [checkKey](#checkkey)
+* [checkMove](#checkmove)
+  * [Object](#object)
+  * [Matrix](#matrix)
+  * [Rigidbody](#rigidbody)
+
+# checkKey
+`updateLoop()`가 호출되기 직전에 실행되며, KeyListener를 구현하는 부분입니다.
+
+# checkMove
+Rigidbody의 이동에 관련된 기능들을 구현했습니다.
+## KeyListener
+### Used methods
+#### keycheck
+```cpp
+bool keycheck(int key)
+```
+key code를 넘겨주면 현재 해당 key가 눌려있는지 여부를 반환합니다.
+##### Arguments
+| Name | Value | Description       |
+|------|-------|-------------------|
+| key  | int   | 확인할 키의 코드값 |
