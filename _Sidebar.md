@@ -8,6 +8,7 @@
 ## Tutorial - spaceship game
 * [[Tutorial part 0 : Introduction]]
 * [[Tutorial part 1 : Getting started]]
+  * [[implemented methods in Tutorial part 1]] 
 * [[Tutorial part 2 : Player movement]]
 * [[Tutorial part 3 : Shoot!]]
 * [[Tutorial part 4 : Enemys]]
