@@ -6,6 +6,8 @@
   * [Object](#object)
   * [Matrix](#matrix)
   * [Rigidbody](#rigidbody)
+* [updateLoop](#updateloop)
+  * [Console](#console)
 
 # initialize
 `start()`가 호출되면 최초로 1회 실행되는 method입니다.
