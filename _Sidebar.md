@@ -7,3 +7,4 @@
 ## Tutorial - spaceship game
 * [[Tutorial part 0 : Introduction]]
 * [[Tutorial part 1 : Getting started]]
+* [[Tutorial part 2 : Player movement]]
