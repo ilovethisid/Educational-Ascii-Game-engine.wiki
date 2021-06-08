@@ -1,5 +1,24 @@
 **Game Loop는 매 Frame별로 실행할 명령을 결정하고 EAG engine의 모든 component들을 연결시켜 주는 역할을 합니다**  
 
+#### Table Of Contents
+
+[Console builder functions](#console-builder-functions)
+  * [buildScreen](#buildscreen)
+  * [setFPS](#setfps)
+  * [setPauseKey](#setpausekey)
+  * [setResumeKey](#setresumekey)
+  * [start](#start)
+  * [exit](#exit)
+
+[Inner loop functions](#inner-loop-functions)
+  * [initialize](#initialize)
+  * [updateLoop](#updateloop)
+  * [checkKey](#checkkey)
+
+[Extras](#extras)
+  * [getKeyListener](#getkeylistener)
+  * [getEnginePath](#getenginepath)
+
 
 # Console builder functions
 최초 1회만 실행되며, 게임을 실행하는 console창을 만들기 위해서 여러가지 옵션을 설정하는 단계입니다.
