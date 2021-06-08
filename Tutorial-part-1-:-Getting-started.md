@@ -61,7 +61,7 @@ in class Game, which makes making a game much easier. Override function initiali
 In function initialize(), we initialized player and boundary, and in updateLoop(), we drew the objects with functions in GraphicEngine. 
 Now we can just start the game in Main. 
 
-'''c++
+```c++
 #define SCREEN_WIDTH 120
 #define SCREEN_HEIGHT 70
 
@@ -80,7 +80,7 @@ int main(void) {
 
 	game.start();
 }
-'''
+```
 
 If you compile and run, you can see the player and boundary.
 
