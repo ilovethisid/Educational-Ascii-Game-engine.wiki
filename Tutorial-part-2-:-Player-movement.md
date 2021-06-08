@@ -1,14 +1,13 @@
 Now we are going to implement player movement. Add checkKey() and checkMove() functions to Game.
 
+#### Game.h
 ```c++
-// in Game.h
+
     void checkKey() override;
     void checkMove(Object& obj);
 ```
-
+#### Game.cpp
 ```c++
-// in Game.cpp
-
 void Game::checkKey()
 {
     checkMove(*player);
