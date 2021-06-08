@@ -59,6 +59,29 @@ void Game::updateLoop()
 In class Game, we declared Object player and boundary. Game inherits GameLoop, so functions and variables in GameLoop can be used 
 in class Game, which makes making a game much easier. Override function initialize() and updateLoop(), and we now have a loop. 
 In function initialize(), we initialized player and boundary, and in updateLoop(), we drew the objects with functions in GraphicEngine. 
-Now we can just start the game in Main. If you compile and run, you can see the player and boundary.
+Now we can just start the game in Main. 
+
+'''c++
+#define SCREEN_WIDTH 120
+#define SCREEN_HEIGHT 70
+
+#include <iostream>
+
+#include "Game.h"
+
+using namespace std;
+
+int main(void) {
+	Game game = Game();
+
+    game.setFPS(12);
+    game.buildScreen(SCREEN_WIDTH, SCREEN_HEIGHT, 11, 11);
+    // set pause and resume key to RETURN key
+
+	game.start();
+}
+'''
+
+If you compile and run, you can see the player and boundary.
 
 
