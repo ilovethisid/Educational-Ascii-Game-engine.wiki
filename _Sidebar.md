@@ -5,4 +5,4 @@
 * [[Physics Engine]]
 ## Tutorial - spaceship game
 * [[Tutorial part 0 : Introduction]]
-* [[Tutorial part 1 : Getting Started]]
+* [[Tutorial part 1 : Getting started]]
