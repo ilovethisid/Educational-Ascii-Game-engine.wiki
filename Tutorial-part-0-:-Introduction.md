@@ -3,5 +3,6 @@ c++ console shooting game. While making your own game, you can get a better unde
 making a game using c++. Enjoy!
 
 
+
 ** Note that this tutorial is for ones who have experienced c++. If you don't know c++ well, we recommend to learn c++ before
 trying out this tutorial.
