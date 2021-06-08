@@ -1,5 +1,5 @@
 First thing you have to do is to clone our repository and download our source codes and header files. You can add them in your editor 
-(e.g. visual studio). Then, create a source file, and name it "Main". 
+(e.g. visual studio) (make sure to check out directory). Then, create a source file, and name it "Main". 
 
 In Main.cpp, create a main function. In here we will create Game object and start the game. But first, we have to make Game class.
 Make class and name it Game. In Game.h and Game.cpp, copy the following code.
