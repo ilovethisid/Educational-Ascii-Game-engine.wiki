@@ -133,8 +133,6 @@ void Game::collisionEvent()
 
 // also declare in Game.h
 ```
-Now we have made bullets and enemies. If you run, you would see bullets firing and enemies coming down. But, you can see that bullets   
-cannot kill enemies and enemies just passes through bullets. That's why we need events. Bullets have to kill enemies and bullets should be   
-deleted for future memory usage. Next time, we'll implement enemy and bullet destruction. 
+Now we have made bullets and enemies. If you run, you would see bullets firing and enemies coming down. But, you can see that bullets cannot kill enemies and enemies just passes through bullets. That's why we need events. Bullets have to kill enemies and bullets should be deleted for future memory usage. Next time, we'll implement enemy and bullet destruction. 
 
 
