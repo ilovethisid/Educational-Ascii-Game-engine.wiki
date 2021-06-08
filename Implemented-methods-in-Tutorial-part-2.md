@@ -24,3 +24,16 @@ key code를 넘겨주면 현재 해당 key가 눌려있는지 여부를 반환�
 | Name | Value | Description       |
 |------|-------|-------------------|
 | key  | int   | 확인할 키의 코드값 |
+
+## Rigidbody
+### Used methods
+#### setVelocity
+```cpp
+void Rigidbody::setVelocity(int x, int y)
+```
+Rigidbody의 속도를 설정합니다. `move()`를 통해 설정된 속도로 Rigidbody를 움직일 수 있습니다.
+##### Arguments
+| Name | Value | Description         |
+|------|-------|---------------------|
+| x    | int   | 설정할 x축 방향 속도 |
+| y    | int   | 설정할 y축 방향 속도 |
