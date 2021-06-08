@@ -23,7 +23,7 @@ public:
 };
 ```
 
-```
+```c++
 #include "Game.h"
 
 Game::Game()
@@ -55,3 +55,10 @@ void Game::updateLoop()
     getConsole().drawTmpObject(*boundary);
 }
 ```
+
+In class Game, we declared Object player and boundary. Game inherits GameLoop, so functions and variables in GameLoop can be used   
+in class Game, which makes making a game much easier. Override function initialize() and updateLoop(), and we now have a loop.   
+In function initialize(), we initialized player and boundary, and in updateLoop(), we drew the objects with functions in GraphicEngine.   
+Now we can just start the game in Main. If you compile and run, you can see the player and boundary. 
+
+
