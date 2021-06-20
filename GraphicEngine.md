@@ -68,6 +68,10 @@ It allows you to make filled Square image Matrix.
 
 It allows you to make Traingle image Matrix.
 
+`Matrix makeFile2Matrix(const char* filename);`
+
+It allows you to make image Matrix from [Ascii Painter(oss)](https://github.com/eu90h/ascii-painter) file.
+
 ## Update function 
 
 `void update();`
