@@ -70,3 +70,5 @@ but we didn't implemented that yet. Also, we didn't implement collision for enem
     }
     // free memory
 ```
+Now if you run the game, you will see player life decreasing when it collides to enemy or enemy bullet.  
+Next time, we will implement score and gameover. 
