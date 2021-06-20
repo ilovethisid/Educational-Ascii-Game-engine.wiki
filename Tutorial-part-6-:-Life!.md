@@ -18,3 +18,32 @@ void Game::drawLife()
 Write drawLife() in updateLoop function. We have to constantly update life to apply changes.  
 If you run, you will see five hearts aligned neatly to represent life.  
 Now we are going to make it diminish.  
+
+When does the player lose life? It is always important to think scenarios in making a game.  
+Well, this was an easy question. Player lose life when attacked by enemy. But there can be many types of attacks from enemy.  
+Crashing into enemy will lose life. Getting shoted by enemy will lose life. In this simple game, there is two, but in complex games  
+there can be many situation that player loses life. We'll focus on those two. In top of collisionEvent(), put below :  
+```c++
+    vector<Object*> player_colliding_objects = player->getCollidingObjects(enemys);
+
+    if (player_colliding_objects.size() >= 1) {
+        for (int i = 0; i < player_colliding_objects.size(); i++) {
+            if (player_life > 0) player_life--;
+            if (player_life <= 0) {
+                // die
+            }
+        }
+    }
+```
+Object->getCollidingObjects() gets the colliding objects with current object. This function is useful when checking colliding objects that  
+collide with important object, such as player. Code on top reduces life by number of colliding enemies. If life is below zero, player should die,  
+but we didn't implemented that yet. Also, we didn't implement collision for enemy bullet yet, so let's add collision to enemy bullet too.  
+```c++
+    // in collisionEvent()
+    for (int j = 0; j < enemy_bullets.size(); ) {
+        if (enemy_bullets[j]->collision_flg) {
+            delete enemy_bullets[j];
+            enemy_bullets.erase(enemy_bullets.begin() + j);
+        }
+        else j++;
+    }
