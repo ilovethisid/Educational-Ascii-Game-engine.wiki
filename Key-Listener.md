@@ -1,4 +1,5 @@
 **Key Listener는 키 입력을 검사하는 독립된 스레드로 동작합니다.**  
+
 The key listener is executed independently of the main function using a thread. The goal is to receive key input in real time, so the time to check the key input should be as short as possible. The confirmation of key down and double-click input takes a long time, so I applied it only to arrow keys as an example, and you can apply it to other keys if you want.
 
 # Normal Key Input
