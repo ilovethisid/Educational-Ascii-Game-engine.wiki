@@ -36,8 +36,9 @@ there can be many situation that player loses life. We'll focus on those two. In
     }
 ```
 Object->getCollidingObjects() gets the colliding objects with current object. This function is useful when checking colliding objects that  
-collide with important object, such as player. Code on top reduces life by number of colliding enemies. If life is below zero, player should die,  
-but we didn't implemented that yet. Also, we didn't implement collision for enemy bullet yet, so let's add collision to enemy bullet too.  
+collide with important object, such as player. Code on top reduces life by number of colliding enemies. If life is below zero,  
+player should die, but we didn't implemented that yet. Also, we didn't implement collision for enemy bullet yet,  
+so let's add collision to enemy bullet too.  
 ```c++
     // in collisionEvent()
     for (int j = 0; j < enemy_bullets.size(); ) {
