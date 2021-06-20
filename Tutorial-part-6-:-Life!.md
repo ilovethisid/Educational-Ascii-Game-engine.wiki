@@ -47,3 +47,26 @@ but we didn't implemented that yet. Also, we didn't implement collision for enem
         }
         else j++;
     }
+
+    for (int i = 0; i < player_colliding_objects.size(); i++) {
+        player_colliding_objects.pop_back();
+    }
+    // free memory
+
+    player_colliding_objects = player->getCollidingObjects(enemy_bullets);
+
+    if (player_colliding_objects.size() >= 1) {
+        for (int i = 0; i < player_colliding_objects.size(); i++) {
+            if (player_life > 0) player_life--;
+            if (player_life <= 0) {
+                // die
+            }
+        }
+    }
+    // collision with enemy bullet
+
+    for (int i = 0; i < player_colliding_objects.size(); i++) {
+        player_colliding_objects.pop_back();
+    }
+    // free memory
+```
