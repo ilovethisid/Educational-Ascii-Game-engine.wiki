@@ -16,4 +16,6 @@
 * [[Tutorial part 4 : Enemys]]
 * [[Tutorial part 5 : Bullet and Enemy events]]
 * [[Tutorial part 6 : Life!]]
+  * [[Used methods in Tutorial part 6]] 
 * [[Tutorial part 7 : Score and End of the game]]
+  * [[Used methods in Tutorial part 7]] 
