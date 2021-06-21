@@ -25,8 +25,8 @@ Object의 y좌표를 반환합니다.
 | int   | 해당 Object instance의 y좌표 |
 
 
-# KeyListener
-Key Listener는 키 입력을 검사하며 독립된 스레드로 동작합니다.
+# GameLoop
+Game Loop는 매 Frame별로 실행할 명령을 결정하고 EAG engine의 모든 component들을 연결시켜 주는 역할을 합니다
 
 ## Used methods
 ### getKeyListener
