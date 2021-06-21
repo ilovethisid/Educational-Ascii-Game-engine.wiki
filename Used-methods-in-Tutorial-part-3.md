@@ -24,6 +24,15 @@ Object의 y좌표를 반환합니다.
 |-------|-----------------------------|
 | int   | 해당 Object instance의 y좌표 |
 
+### getImage
+```cpp
+Matrix& Object::getImage()
+```
+`Object::makeImage`에서 만든 image Matrix를 반환합니다.
+#### Returns
+| Value  | Description                 |
+|--------|-----------------------------|
+| Matrix | 해당 instance의 image Matrix |
 
 # GameLoop
 Game Loop는 매 Frame별로 실행할 명령을 결정하고 EAG engine의 모든 component들을 연결시켜 주는 역할을 합니다
