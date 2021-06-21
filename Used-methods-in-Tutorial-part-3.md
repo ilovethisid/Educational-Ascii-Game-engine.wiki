@@ -24,6 +24,11 @@ Object의 y좌표를 반환합니다.
 |-------|-----------------------------|
 | int   | 해당 Object instance의 y좌표 |
 
+
+# KeyListener
+Key Listener는 키 입력을 검사하며 독립된 스레드로 동작합니다.
+
+## Used methods
 ### getKeyListener
 ```cpp
 KeyListener& GameLoop::getKeyListener()
