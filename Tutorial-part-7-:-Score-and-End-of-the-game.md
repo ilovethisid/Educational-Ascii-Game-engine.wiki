@@ -43,6 +43,7 @@ if (count_frames % score_interval == 0) {
 }
 // you can set score_interval by fps operations
 ```
+
 <br/>
 Last time, we made hp for our player, but still the player is invincible. Now  
 we are going to make player die.  
