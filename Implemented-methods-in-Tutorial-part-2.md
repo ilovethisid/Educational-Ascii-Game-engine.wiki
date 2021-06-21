@@ -45,7 +45,7 @@ Rigidbody의 속도를 설정합니다. `move()`를 통해 설정된 속도로 R
 ```cpp
 void Object::move(vector<Object*>& objects)
 ```
-설정된 속도로 Object를 움직압니다.
+설정된 속도로 Object를 움직입니다.
 ##### Arguments
 | Name    | Value           | Description                |
 |---------|-----------------|----------------------------|
