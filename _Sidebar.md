@@ -15,3 +15,4 @@
 * [[Tutorial part 4 : Enemys]]
 * [[Tutorial part 5 : Bullet and Enemy events]]
 * [[Tutorial part 6 : Life!]]
+* [[Tutorial part 7 : Score and End of the game]]
