@@ -14,3 +14,4 @@
 * [[Tutorial part 3 : Shoot!]]
 * [[Tutorial part 4 : Enemys]]
 * [[Tutorial part 5 : Bullet and Enemy events]]
+* [[Tutorial part 6 : Life!]]
