@@ -47,12 +47,14 @@ if (count_frames % score_interval == 0) {
 <br/>
 Last time, we made hp for our player, but still the player is invincible. Now  
 we are going to make player die.  
+
 ```c++
 void Game::dieEvent()
 {
     exit();
 }
 ```
+
 Add this function and call it when player life<=0. We are making a console game, so  
 exiting from this console window will make the game end. If you run the game,  
 you will see life, enemies, and you will die when hp = 0. So far, we have made  
